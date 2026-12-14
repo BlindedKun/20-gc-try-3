@@ -1,24 +1,38 @@
 [gd_scene format=3 uid="uid://nvkvb8gv6rjv"]
 
-[ext_resource type="Script" uid="uid://bkm4v15li1fvj" path="res://scripts/flappy.gd" id="1_7odk6"]
+[ext_resource type="Script" uid="uid://cqn81wxk1wwnf" path="res://scripts/flappy.gd" id="1_7odk6"]
+[ext_resource type="Texture2D" uid="uid://1kcir2a11hrm" path="res://assets/sprites/bird_blue_1.png" id="2_6ffq1"]
 [ext_resource type="Texture2D" uid="uid://btyu52yi24gdi" path="res://assets/sprites/bird_blue_0.png" id="2_7odk6"]
+[ext_resource type="Texture2D" uid="uid://daufwiq5h08ck" path="res://assets/sprites/bird_blue_2.png" id="3_ahiyn"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_7odk6"]
-radius = 27.0
+[sub_resource type="SpriteFrames" id="SpriteFrames_g7ypk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_7odk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6ffq1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ahiyn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
-[node name="Flappy" type="CharacterBody2D" unique_id=2103401682]
-position = Vector2(548, 389)
-scale = Vector2(0.5, 0.5)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n21g0"]
+radius = 6.0
+height = 18.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=7975584]
+position = Vector2(100, 400)
 script = ExtResource("1_7odk6")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1687103568]
-position = Vector2(-9, -18)
-scale = Vector2(2.6764705, 3.6666667)
-texture = ExtResource("2_7odk6")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=310014009]
+sprite_frames = SubResource("SpriteFrames_g7ypk")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=560181693]
-position = Vector2(-7, -18)
-shape = SubResource("CircleShape2D_7odk6")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1645047715]
-position = Vector2(-7, -18)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1009863706]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_n21g0")
