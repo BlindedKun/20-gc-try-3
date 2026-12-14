@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bbgt5vb8esdvw"]
+
+[ext_resource type="Script" uid="uid://b7wns2tiothdf" path="res://scripts/pipe.gd" id="1_n21g0"]
+
+[node name="Pipe" type="Node2D" unique_id=1966141816]
+script = ExtResource("1_n21g0")
