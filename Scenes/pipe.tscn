@@ -7,23 +7,22 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n21g0"]
 size = Vector2(22, 160)
 
-[node name="Node2D" type="Node2D" unique_id=571049359]
-
-[node name="Pipe" type="Area2D" parent="." unique_id=1505481513]
+[node name="Pipe" type="Area2D" unique_id=1505481513]
 position = Vector2(0, -215)
 script = ExtResource("1_n21g0")
 
-[node name="Top" type="Sprite2D" parent="Pipe" unique_id=1427679114]
+[node name="Top" type="Sprite2D" parent="." unique_id=1427679114]
 texture = ExtResource("2_p1buf")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pipe" unique_id=1063789632]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1063789632]
 shape = SubResource("RectangleShape2D_n21g0")
 
-[node name="Bottom" type="Area2D" parent="." unique_id=9421896]
-script = ExtResource("1_n21g0")
-
-[node name="Sprite2D" type="Sprite2D" parent="Bottom" unique_id=1649947605]
+[node name="Bottom" type="Sprite2D" parent="." unique_id=1649947605]
+position = Vector2(0, 215)
 texture = ExtResource("3_6svvj")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Bottom" unique_id=748428716]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=748428716]
+position = Vector2(0, 215)
 shape = SubResource("RectangleShape2D_n21g0")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
