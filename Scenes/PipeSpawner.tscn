@@ -1,3 +1,12 @@
 [gd_scene format=3 uid="uid://bbgt5vb8esdvw"]
 
+[ext_resource type="Script" uid="uid://b7wns2tiothdf" path="res://scripts/PipeSpawner.gd" id="1_tieta"]
+
 [node name="PipeSpawner" type="Node2D" unique_id=1966141816]
+script = ExtResource("1_tieta")
+
+[node name="Timer" type="Timer" parent="." unique_id=826001184]
+wait_time = 1.75
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

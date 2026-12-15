@@ -8,17 +8,19 @@
 size = Vector2(22, 160)
 
 [node name="Pipe" type="Area2D" unique_id=1505481513]
-position = Vector2(126, 9)
+position = Vector2(4, -123)
 script = ExtResource("1_n21g0")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1427679114]
+position = Vector2(0, 20)
 texture = ExtResource("2_p1buf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1063789632]
+position = Vector2(0, 20)
 shape = SubResource("RectangleShape2D_n21g0")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=1649947605]
-position = Vector2(0, 215)
+position = Vector2(0, 220)
 texture = ExtResource("3_6svvj")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=748428716]

@@ -31,7 +31,7 @@ script = ExtResource("1_7odk6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=310014009]
 sprite_frames = SubResource("SpriteFrames_g7ypk")
-frame_progress = 0.9364854
+frame_progress = 0.33481246
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1009863706]
 rotation = 1.5707964

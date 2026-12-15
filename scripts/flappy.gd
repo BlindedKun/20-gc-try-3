@@ -27,7 +27,7 @@ func _physics_process(delta: float) -> void: #handles speed and gravity
 		velocity.y = JUMP_VELOCITY
 		set_rotation(deg_to_rad(velocity.y * 0.05))
 		$AnimatedSprite2D.play()
-	rotation = deg_to_rad(clamp(velocity.y * 0.05, -25, 70))
+	rotation = deg_to_rad(clamp(velocity.y * 0.11, -25, 70))
 	
 	
 	var direction := Input.get_axis("ui_left", "ui_right")
