@@ -24,15 +24,17 @@ animations = [{
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n21g0"]
 radius = 6.0
-height = 18.0
+height = 17.142857
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=7975584]
 script = ExtResource("1_7odk6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=310014009]
+scale = Vector2(0.7, 0.7)
 sprite_frames = SubResource("SpriteFrames_g7ypk")
 frame_progress = 0.33481246
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1009863706]
 rotation = 1.5707964
+scale = Vector2(0.7, 0.7)
 shape = SubResource("CapsuleShape2D_n21g0")
