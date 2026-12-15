@@ -4,7 +4,7 @@ const MAX_VEL = 50 #pushes bird down
 const FLAP_SPEED = 30 #jump height
 var flying : bool = false # checks if bird is flying
 var falling: bool = false #checks if bird hit obstacle
-const START_POS = Vector2(100,400) # bird start position
+const START_POS = Vector2(67,76) # bird start position
 
 func _ready() -> void:
 	reset()

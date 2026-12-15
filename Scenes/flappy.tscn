@@ -27,7 +27,6 @@ radius = 6.0
 height = 18.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=7975584]
-position = Vector2(100, 400)
 script = ExtResource("1_7odk6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=310014009]

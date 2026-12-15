@@ -1,15 +1,29 @@
 [gd_scene format=3 uid="uid://6bx0fmdji5h7"]
 
 [ext_resource type="Script" uid="uid://untq7pjvh30j" path="res://scripts/pipe.gd" id="1_n21g0"]
+[ext_resource type="Texture2D" uid="uid://f1b5r0dq2qwd" path="res://assets/sprites/pipe_green_top.png" id="2_p1buf"]
+[ext_resource type="Texture2D" uid="uid://dw5w3k64lws27" path="res://assets/sprites/pipe_green_bottom.png" id="3_6svvj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n21g0"]
+size = Vector2(22, 160)
 
-[node name="Pipe" type="Area2D" unique_id=1505481513]
+[node name="Node2D" type="Node2D" unique_id=571049359]
+
+[node name="Pipe" type="Area2D" parent="." unique_id=1505481513]
+position = Vector2(0, -215)
 script = ExtResource("1_n21g0")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1427679114]
+[node name="Top" type="Sprite2D" parent="Pipe" unique_id=1427679114]
+texture = ExtResource("2_p1buf")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1063789632]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pipe" unique_id=1063789632]
 shape = SubResource("RectangleShape2D_n21g0")
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=103904821]
+[node name="Bottom" type="Area2D" parent="." unique_id=9421896]
+script = ExtResource("1_n21g0")
+
+[node name="Sprite2D" type="Sprite2D" parent="Bottom" unique_id=1649947605]
+texture = ExtResource("3_6svvj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bottom" unique_id=748428716]
+shape = SubResource("RectangleShape2D_n21g0")
