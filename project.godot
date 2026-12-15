@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="20 GC try 3"
-run/main_scene="uid://nvkvb8gv6rjv"
+run/main_scene="uid://cmk3d1n0l2c0u"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 

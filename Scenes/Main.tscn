@@ -3,12 +3,14 @@
 [ext_resource type="Script" uid="uid://cyb3yaqo285rc" path="res://scripts/main.gd" id="1_rgh2o"]
 [ext_resource type="Texture2D" uid="uid://dccn8dx5hl6j6" path="res://assets/sprites/background_day.png" id="1_sn1xx"]
 [ext_resource type="Texture2D" uid="uid://bxtnyyn7eggtw" path="res://assets/sprites/ground.png" id="2_4aqey"]
+[ext_resource type="PackedScene" uid="uid://6bx0fmdji5h7" path="res://Scenes/pipe.tscn" id="2_pbw6q"]
 [ext_resource type="PackedScene" uid="uid://nvkvb8gv6rjv" path="res://Scenes/flappy.tscn" id="3_4aqey"]
 
 [node name="Node" type="Node" unique_id=2081973619]
 script = ExtResource("1_rgh2o")
+scene_to_instantiate = ExtResource("2_pbw6q")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=117469035]
+[node name="Background" type="Sprite2D" parent="." unique_id=117469035]
 position = Vector2(83.50001, 73)
 scale = Vector2(1.1736112, 1.015625)
 texture = ExtResource("1_sn1xx")
@@ -21,8 +23,9 @@ follow_viewport = false
 ignore_camera_scroll = true
 
 [node name="Ground" type="Sprite2D" parent="Parallax2D" unique_id=1441873387]
+z_index = 1
 position = Vector2(84.99999, 227)
 scale = Vector2(1.0357144, 1)
 texture = ExtResource("2_4aqey")
 
-[node name="CharacterBody2D" parent="." unique_id=7975584 instance=ExtResource("3_4aqey")]
+[node name="Flappy" parent="." unique_id=7975584 instance=ExtResource("3_4aqey")]

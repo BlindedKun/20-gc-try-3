@@ -8,7 +8,7 @@
 size = Vector2(22, 160)
 
 [node name="Pipe" type="Area2D" unique_id=1505481513]
-position = Vector2(0, -215)
+position = Vector2(126, 9)
 script = ExtResource("1_n21g0")
 
 [node name="Top" type="Sprite2D" parent="." unique_id=1427679114]
