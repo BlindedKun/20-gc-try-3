@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://2a73ox6igj3t"]
+
+[ext_resource type="Script" uid="uid://b6lhjnb15kw7c" path="res://scripts/gameover.gd" id="1_fg4p2"]
+
+[node name="Gameover" type="Control" unique_id=995763653]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fg4p2")
+
+[node name="Label" type="Label" parent="." unique_id=1730400417]
+layout_mode = 0
+offset_right = 168.0
+offset_bottom = 46.0
+text = "Dumahh"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1104359004]
+layout_mode = 0
+offset_top = 94.0
+offset_right = 168.0
+offset_bottom = 134.0
+text = "Try again bum"

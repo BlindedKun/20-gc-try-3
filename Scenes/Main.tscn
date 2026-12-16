@@ -30,3 +30,19 @@ scale = Vector2(1.0357144, 1)
 texture = ExtResource("2_4aqey")
 
 [node name="Flappy" parent="." unique_id=7975584 instance=ExtResource("3_4aqey")]
+
+[node name="Control" type="Control" parent="." unique_id=520162153]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control" unique_id=1612906491]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Button" type="Button" parent="Control" unique_id=474280778]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
