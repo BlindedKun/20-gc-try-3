@@ -54,4 +54,6 @@ process_mode = 2
 [connection signal="hit" from="PipeSpawner" to="." method="_on_pipe_spawner_hit"]
 [connection signal="body_entered" from="Parallax2D/Ground" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Parallax2D/Ground" to="Parallax2D/Ground" method="_on_body_entered"]
+[connection signal="hit" from="Parallax2D/Ground" to="." method="_on_ground_hit"]
 [connection signal="timeout" from="Parallax2D/Ground/Timer" to="Parallax2D/Ground" method="_on_timer_timeout"]
+[connection signal="restart" from="Gameover" to="." method="_on_gameover_restart"]
