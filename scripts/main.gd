@@ -2,8 +2,19 @@ extends Node
 
 func _ready() -> void:
 	$Gameover.hide()
+
+func _on_pipe_spawner_hit() -> void:
+	print("main got hit")
+	game_over()
 	
-
-
-func _on_ground_body_entered(body: Node2D) -> void:
-	pass # Replace with function body.
+func game_over() -> void:
+	$Gameover.show()
+	$Flappy.set_physics_process(false)
+	
+	
+	
+	
+	
+	
+	
+	

@@ -28,27 +28,30 @@ autoscroll = Vector2(-50, 0)
 follow_viewport = false
 ignore_camera_scroll = true
 
-[node name="Area2D" type="Area2D" parent="Parallax2D" unique_id=1662794783]
+[node name="Ground" type="Area2D" parent="Parallax2D" unique_id=1662794783]
 position = Vector2(84, 228)
 script = ExtResource("4_jw32o")
 
-[node name="Ground2" type="Sprite2D" parent="Parallax2D/Area2D" unique_id=1441873387]
+[node name="Ground2" type="Sprite2D" parent="Parallax2D/Ground" unique_id=1441873387]
 z_index = 1
 position = Vector2(-1.0000114, -1)
 scale = Vector2(1.0119048, 1)
 texture = ExtResource("2_4aqey")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Parallax2D/Area2D" unique_id=567101766]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parallax2D/Ground" unique_id=567101766]
 light_mask = 2
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_v1gob")
 
-[node name="Timer" type="Timer" parent="Parallax2D/Area2D" unique_id=1672891993]
+[node name="Timer" type="Timer" parent="Parallax2D/Ground" unique_id=1672891993]
 wait_time = 0.005
 
 [node name="Flappy" parent="." unique_id=7975584 instance=ExtResource("3_4aqey")]
 
 [node name="Gameover" parent="." unique_id=961891093 instance=ExtResource("6_v1gob")]
+process_mode = 2
 
-[connection signal="body_entered" from="Parallax2D/Area2D" to="Parallax2D/Area2D" method="_on_body_entered"]
-[connection signal="timeout" from="Parallax2D/Area2D/Timer" to="Parallax2D/Area2D" method="_on_timer_timeout"]
+[connection signal="hit" from="PipeSpawner" to="." method="_on_pipe_spawner_hit"]
+[connection signal="body_entered" from="Parallax2D/Ground" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Parallax2D/Ground" to="Parallax2D/Ground" method="_on_body_entered"]
+[connection signal="timeout" from="Parallax2D/Ground/Timer" to="Parallax2D/Ground" method="_on_timer_timeout"]
