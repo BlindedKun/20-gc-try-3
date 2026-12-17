@@ -5,7 +5,16 @@
 [ext_resource type="Texture2D" uid="uid://dw5w3k64lws27" path="res://assets/sprites/pipe_green_bottom.png" id="3_6svvj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n21g0"]
-size = Vector2(22, 160)
+size = Vector2(22, 144.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p1buf"]
+size = Vector2(22, 146)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6svvj"]
+size = Vector2(24, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6yjks"]
+size = Vector2(24, 10)
 
 [node name="Pipe" type="Area2D" unique_id=1505481513]
 position = Vector2(4, -123)
@@ -15,23 +24,33 @@ script = ExtResource("1_n21g0")
 position = Vector2(0, 20)
 texture = ExtResource("2_p1buf")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1063789632]
-position = Vector2(0, 20)
+[node name="Top Pipe" type="CollisionShape2D" parent="." unique_id=1063789632]
+position = Vector2(0, 12.25)
 shape = SubResource("RectangleShape2D_n21g0")
 
 [node name="Bottom" type="Sprite2D" parent="." unique_id=1649947605]
 position = Vector2(0, 220)
 texture = ExtResource("3_6svvj")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=748428716]
-position = Vector2(0, 215)
-shape = SubResource("RectangleShape2D_n21g0")
+[node name="Bottom Pipe" type="CollisionShape2D" parent="." unique_id=1978755569]
+position = Vector2(0, 226)
+shape = SubResource("RectangleShape2D_p1buf")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=513803419]
 position = Vector2(0, 215)
 rect = Rect2(-12, -277, 24, 357)
 
 [node name="Timer" type="Timer" parent="." unique_id=1851325445]
+wait_time = 0.2
+
+[node name="Topa Part" type="CollisionShape2D" parent="." unique_id=639769643]
+position = Vector2(0, 93)
+shape = SubResource("RectangleShape2D_6svvj")
+
+[node name="Top Part" type="CollisionShape2D" parent="." unique_id=1042778890]
+light_mask = 2
+position = Vector2(0, 146)
+shape = SubResource("RectangleShape2D_6yjks")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

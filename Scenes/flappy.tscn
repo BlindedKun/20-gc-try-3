@@ -23,8 +23,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n21g0"]
-radius = 6.0
-height = 17.142857
+radius = 5.7142854
+height = 11.428571
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=7975584]
 script = ExtResource("1_7odk6")

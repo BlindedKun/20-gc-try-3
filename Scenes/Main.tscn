@@ -4,7 +4,12 @@
 [ext_resource type="Texture2D" uid="uid://dccn8dx5hl6j6" path="res://assets/sprites/background_day.png" id="1_sn1xx"]
 [ext_resource type="Texture2D" uid="uid://bxtnyyn7eggtw" path="res://assets/sprites/ground.png" id="2_4aqey"]
 [ext_resource type="PackedScene" uid="uid://nvkvb8gv6rjv" path="res://Scenes/flappy.tscn" id="3_4aqey"]
+[ext_resource type="Script" uid="uid://c0n4yq4y31fkt" path="res://scripts/ground.gd" id="4_jw32o"]
 [ext_resource type="PackedScene" uid="uid://bbgt5vb8esdvw" path="res://Scenes/PipeSpawner.tscn" id="5_pbw6q"]
+[ext_resource type="PackedScene" uid="uid://2a73ox6igj3t" path="res://Scenes/gameover.tscn" id="6_v1gob"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v1gob"]
+size = Vector2(168, 51)
 
 [node name="Node" type="Node" unique_id=2081973619]
 script = ExtResource("1_rgh2o")
@@ -23,26 +28,27 @@ autoscroll = Vector2(-50, 0)
 follow_viewport = false
 ignore_camera_scroll = true
 
-[node name="Ground" type="Sprite2D" parent="Parallax2D" unique_id=1441873387]
+[node name="Area2D" type="Area2D" parent="Parallax2D" unique_id=1662794783]
+position = Vector2(84, 228)
+script = ExtResource("4_jw32o")
+
+[node name="Ground2" type="Sprite2D" parent="Parallax2D/Area2D" unique_id=1441873387]
 z_index = 1
-position = Vector2(84.99999, 227)
-scale = Vector2(1.0357144, 1)
+position = Vector2(-1.0000114, -1)
+scale = Vector2(1.0119048, 1)
 texture = ExtResource("2_4aqey")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Parallax2D/Area2D" unique_id=567101766]
+light_mask = 2
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_v1gob")
+
+[node name="Timer" type="Timer" parent="Parallax2D/Area2D" unique_id=1672891993]
+wait_time = 0.005
 
 [node name="Flappy" parent="." unique_id=7975584 instance=ExtResource("3_4aqey")]
 
-[node name="Control" type="Control" parent="." unique_id=520162153]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Gameover" parent="." unique_id=961891093 instance=ExtResource("6_v1gob")]
 
-[node name="Label" type="Label" parent="Control" unique_id=1612906491]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-
-[node name="Button" type="Button" parent="Control" unique_id=474280778]
-layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+[connection signal="body_entered" from="Parallax2D/Area2D" to="Parallax2D/Area2D" method="_on_body_entered"]
+[connection signal="timeout" from="Parallax2D/Area2D/Timer" to="Parallax2D/Area2D" method="_on_timer_timeout"]
