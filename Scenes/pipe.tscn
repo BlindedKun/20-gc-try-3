@@ -16,6 +16,9 @@ size = Vector2(24, 10)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6yjks"]
 size = Vector2(24, 10)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wxnld"]
+size = Vector2(8, 60)
+
 [node name="Pipe" type="Area2D" unique_id=1505481513]
 position = Vector2(4, -123)
 script = ExtResource("1_n21g0")
@@ -49,5 +52,13 @@ light_mask = 2
 position = Vector2(0, 146)
 shape = SubResource("RectangleShape2D_6yjks")
 
+[node name="Score" type="Area2D" parent="." unique_id=146638184]
+position = Vector2(21, 124)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Score" unique_id=1621285841]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_wxnld")
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="body_entered" from="Score" to="." method="_on_score_body_entered"]

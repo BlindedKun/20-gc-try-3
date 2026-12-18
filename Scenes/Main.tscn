@@ -49,9 +49,16 @@ wait_time = 0.005
 [node name="Flappy" parent="." unique_id=7975584 instance=ExtResource("3_4aqey")]
 
 [node name="Gameover" parent="." unique_id=961891093 instance=ExtResource("6_v1gob")]
-process_mode = 2
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=368995568]
+offset_left = 58.0
+offset_top = -3.0
+offset_right = 100.0
+offset_bottom = 20.0
+text = "score:"
 
 [connection signal="hit" from="PipeSpawner" to="." method="_on_pipe_spawner_hit"]
+[connection signal="scored" from="PipeSpawner" to="." method="_on_pipe_spawner_scored"]
 [connection signal="body_entered" from="Parallax2D/Ground" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Parallax2D/Ground" to="Parallax2D/Ground" method="_on_body_entered"]
 [connection signal="hit" from="Parallax2D/Ground" to="." method="_on_ground_hit"]

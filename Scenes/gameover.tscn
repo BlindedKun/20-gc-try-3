@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://2a73ox6igj3t"]
 
 [ext_resource type="Script" uid="uid://b6lhjnb15kw7c" path="res://scripts/gameover.gd" id="1_fg4p2"]
-[ext_resource type="Texture2D" uid="uid://bi3t8abrjgn16" path="res://assets/sprites/button_ok.png" id="2_qpupn"]
+[ext_resource type="Texture2D" uid="uid://ouf5odbpboig" path="res://assets/sprites/restart.png" id="2_qpupn"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wq773"]
 texture = ExtResource("2_qpupn")
@@ -13,13 +13,16 @@ texture = ExtResource("2_qpupn")
 texture = ExtResource("2_qpupn")
 
 [node name="Gameover" type="CanvasLayer" unique_id=961891093]
+process_mode = 2
+scale = Vector2(0.5, 0.5)
+transform = Transform2D(0.5, 0, 0, 0.5, 0, 0)
 script = ExtResource("1_fg4p2")
 
 [node name="Button" type="Button" parent="." unique_id=135761449]
-offset_left = 2.0
-offset_top = 90.0
-offset_right = 167.0
-offset_bottom = 147.0
+offset_left = 52.0
+offset_top = 286.0
+offset_right = 217.0
+offset_bottom = 343.0
 theme_override_styles/normal = SubResource("StyleBoxTexture_wq773")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_5jis3")
 theme_override_styles/hover = SubResource("StyleBoxTexture_rugk2")
