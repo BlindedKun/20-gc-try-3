@@ -57,3 +57,4 @@ and that's pretty much it for now!
 # How to play
 
 Its on Itch.io available on browser the resolution is a bit funky monkey but its working
+[Here](https://blindedgkun.itch.io/flappy-birdbut-worse)
