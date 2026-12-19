@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="20 GC try 3"
-run/main_scene="uid://cmk3d1n0l2c0u"
+run/main_scene="uid://dk283gjq0vos2"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -19,8 +19,9 @@ config/icon="res://icon.svg"
 
 window/size/viewport_width=168
 window/size/viewport_height=256
+window/size/window_width_override=504
+window/size/window_height_override=768
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 window/stretch/scale=1.2
 window/default_gravity_vector=Vector2(0, 1)
 

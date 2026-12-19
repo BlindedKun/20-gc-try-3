@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dk283gjq0vos2"]
+
+[ext_resource type="Script" uid="uid://d276c8skta2j7" path="res://scripts/main_menu.gd" id="1_28flt"]
+
+[node name="Main Menu" type="Node2D" unique_id=1707523681]
+script = ExtResource("1_28flt")
+
+[node name="Button Manager" type="Control" parent="." unique_id=933987059]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Start" type="Button" parent="Button Manager" unique_id=2031156776]
+layout_mode = 0
+offset_top = 16.0
+offset_right = 107.0
+offset_bottom = 48.0
+text = "begin"
+
+[node name="Quit" type="Button" parent="Button Manager" unique_id=1994388108]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 81.0
+offset_right = 166.0
+offset_bottom = 113.0
+text = "coward"
+
+[connection signal="pressed" from="Button Manager/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Button Manager/Quit" to="." method="_on_quit_pressed"]
