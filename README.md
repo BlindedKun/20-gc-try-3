@@ -28,7 +28,7 @@ in reality i have no clue, but i decided i want to do this so I'll do it Inshall
 anyways enough about that 
 ```GDScript ```
 this was done fully in godot
-![alt text](https://your-link.com/cool.gif) this is a place holder till i get actual footage of the game probably later today
+![Flappy](Images/Flappy.png) this is a place holder till i get actual footage of the game probably later today
 i saw a "Problems you had to fix" like recommendation 
 and in reality everything probably had to be fixed and still has as i said by any means i am not a great coder
 the spawner scene needed an hour probably more by itself
