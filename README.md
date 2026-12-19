@@ -54,6 +54,6 @@ and used it on the ground
 used an animatedcharacter2d which is way cooler than a regular old character2d 
 learned a little about github along the way aswell that's probably the reason my project split up randomly lol
 and that's pretty much it for now!
-#How to play
+# How to play
 
 Its on Itch.io available on browser the resolution is a bit funky monkey but its working
