@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://2a73ox6igj3t" path="res://Scenes/gameover.tscn" id="6_v1gob"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v1gob"]
-size = Vector2(168, 51)
+size = Vector2(171, 55)
 
 [node name="Node" type="Node" unique_id=2081973619]
 script = ExtResource("1_rgh2o")
@@ -34,13 +34,13 @@ script = ExtResource("4_jw32o")
 
 [node name="Ground2" type="Sprite2D" parent="Parallax2D/Ground" unique_id=1441873387]
 z_index = 1
-position = Vector2(-1.0000114, -1)
+position = Vector2(1.0000038, -1)
 scale = Vector2(1.0119048, 1)
 texture = ExtResource("2_4aqey")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Parallax2D/Ground" unique_id=567101766]
 light_mask = 2
-position = Vector2(0, -0.5)
+position = Vector2(0.5, -2.5)
 shape = SubResource("RectangleShape2D_v1gob")
 
 [node name="Timer" type="Timer" parent="Parallax2D/Ground" unique_id=1672891993]
